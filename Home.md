@@ -9,4 +9,8 @@ How to use the challenge simulator.
 7. Open the folder and hit the file name next to **My Drive**.
 8. Hit download.(it will be in the C folder)
 9. Tap on the file and hit extract all.
-10.Hit browse and select D and hit enter.
+10.Hit browse and select the D folder and hit enter.
+11. Then open unity and hit open from disk
+12. Open the project from the saved folder. 
+13. Once fully loaded, hit open scene, hit **Scenes** and then the file in scenes. 
+14. Once loaded, hit GameSettings and click Build and Run, and then click that button again. 

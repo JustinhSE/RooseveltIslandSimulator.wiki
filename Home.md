@@ -14,3 +14,10 @@ How to use the challenge simulator.
 12. Open the project from the saved folder. 
 13. Once fully loaded, hit open scene, hit **Scenes** and then the file in scenes. 
 14. Once loaded, hit GameSettings and click Build and Run, and then click that button again. 
+
+Alternatively, using Github Desktop:
+
+1. Go to GitHub Desktop, clone this respiratory (if not done already), and make sure to pull any changes.
+2. Open Unity Hub, open the challenge project, then open the scene you would like to see after it loads.
+3. Export the scene to a build by going to **Files** and then **Build and Run**.
+4. Use the arrow keys or WASD to move the bus around Roosevelt Island.

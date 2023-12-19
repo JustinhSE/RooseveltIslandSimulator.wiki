@@ -20,4 +20,4 @@ Alternatively, using Github Desktop:
 1. Go to GitHub Desktop, clone this respiratory (if not done already), and make sure to pull any changes.
 2. Open Unity Hub, open the challenge project, then open the scene you would like to see after it loads.
 3. Export the scene to a build by going to **Files** and then **Build and Run**.
-4. Use the arrow keys or WASD to move the bus around Roosevelt Island.
+4. Use the arrow keys or WASD to move the car around Roosevelt Island.
